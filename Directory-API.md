@@ -2,7 +2,7 @@
 
 * [PrincipalContext.ValidateCredentials Method](https://docs.microsoft.com/en-nz/dotnet/api/system.directoryservices.accountmanagement.principalcontext.validatecredentials?view=dotnet-plat-ext-3.1)
 
-[PrincipalSearcher Class](https://docs.microsoft.com/en-nz/dotnet/api/system.directoryservices.accountmanagement.principalsearcher?view=dotnet-plat-ext-3.1)
+* [PrincipalSearcher Class](https://docs.microsoft.com/en-nz/dotnet/api/system.directoryservices.accountmanagement.principalsearcher?view=dotnet-plat-ext-3.1)
 
 
 
