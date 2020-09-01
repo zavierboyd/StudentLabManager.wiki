@@ -1,4 +1,5 @@
 * [System.DirectoryServices.AccountManagement](https://docs.microsoft.com/en-nz/dotnet/api/system.directoryservices.accountmanagement?view=dotnet-plat-ext-3.1)
+
 * [PrincipalContext Class](https://docs.microsoft.com/en-nz/dotnet/api/system.directoryservices.accountmanagement.principalcontext?view=dotnet-plat-ext-3.1)
 
 * [PrincipalContext.ValidateCredentials Method](https://docs.microsoft.com/en-nz/dotnet/api/system.directoryservices.accountmanagement.principalcontext.validatecredentials?view=dotnet-plat-ext-3.1)
