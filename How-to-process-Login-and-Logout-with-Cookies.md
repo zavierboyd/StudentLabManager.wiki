@@ -7,6 +7,7 @@
 //add it above app.UseAuthentication(),The order of app configuration is very important.
 
 3. In LoginController.cs,Use System.Security.Claims Class to configure Cookies:
+
 `var claims = new[] { new Claim("UserName", txtuser) };
             var claimsIdentity = new ClaimsIdentity(claims, CookieAuthenticationDefaults.AuthenticationScheme);
 
