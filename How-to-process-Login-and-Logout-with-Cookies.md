@@ -21,6 +21,7 @@
 > In cshtml: `User.Claims.Where(user => user.Type == "UserName").First().Value`
 
 5. Remove Cookies(Sign Out):
+
 `public IActionResult Index()
         {
             Task.Run(async () =>
