@@ -16,7 +16,7 @@
                 await HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, claimsPrincipal);
             }).Wait();`
 4. Get UserName from Cookies:
-> In cs:`HttpContext.User.Claims.Where(user => user.Type == "UserName").First().Value`;
+> In cs: `HttpContext.User.Claims.Where(user => user.Type == "UserName").First().Value`;
 > In cshtml: `User.Claims.Where(user => user.Type == "UserName").First().Value`
 
 5. Remove Cookies(Sign Out):
