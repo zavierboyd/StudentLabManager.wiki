@@ -1,22 +1,4 @@
-{
-  "exam": "life",
-  "class": "I111",
-  "duration": 70,
-  "schedule": [
-    {
-      "date": "2020-09-16",
-      "timeSlots": [
-        {
-          "startTime": "02:50",
-          "studentNo": 10,
-          "place": "over there"
-        }
-      ]
-    }
-  ]
-}
-
-
+```
 {
   "title": "Test Schedule",
   "type": "object",
@@ -91,6 +73,29 @@
     }
   }
 }
+```
+
+
+```
+{
+  "exam": "life",
+  "class": "I111",
+  "duration": 70,
+  "schedule": [
+    {
+      "date": "2020-09-16",
+      "timeSlots": [
+        {
+          "startTime": "02:50",
+          "studentNo": 10,
+          "place": "over there"
+        }
+      ]
+    }
+  ]
+}
+```
 
 https://pmk65.github.io/jedemov2/dist/demo.html
+
 https://github.com/json-editor/json-editor#json-editor
