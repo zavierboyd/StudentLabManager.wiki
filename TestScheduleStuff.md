@@ -99,3 +99,5 @@
 https://pmk65.github.io/jedemov2/dist/demo.html
 
 https://github.com/json-editor/json-editor#json-editor
+
+https://cdn.jsdelivr.net/npm/@json-editor/json-editor@latest/dist/jsoneditor.min.js
