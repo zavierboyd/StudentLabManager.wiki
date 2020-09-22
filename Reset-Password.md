@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/22261176/how-to-set-change-active-directory-user-password-across-domains-using-c-sharp-n
